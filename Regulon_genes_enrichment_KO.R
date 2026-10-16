@@ -165,8 +165,6 @@
     labs(title = "Enrichment of Regulon associated genes with KO marker genes",
          x= "Stages",
          y="Regulons")
-  
-
 
 ##------------------------------------------------------------------------------
 ## WT gained genes
@@ -314,8 +312,6 @@
   
   ggplot(ko_wt_fishers_sub, aes(x=stage, y = cell_type, fill = -log10(adj_p_val)))+
     geom_tile(stat = "identity", width=1, color="black",linewidth = 0.01,height=1.2)+
-    #geom_point(aes(size = -log10(adj_p_val), fill = odds_ratio),shape = 21) +
-    #scale_size_continuous(name = "-log10(p_value)", range = c(1,10)) +
     theme_few(base_size = 13)+
     scale_fill_viridis(trans="sqrt")+
     geom_text(aes(label = round(odds_ratio,1)), size = 3)+
