@@ -1,5 +1,5 @@
 ##----------------------------------------------------------------------------------------------
-## Function to perform multiple fishers enrichment test on a wide format data frame for genes
+## Function to perform fishers enrichment test on a wide format data frame for genes
 ##----------------------------------------------------------------------------------------------
 
 ## libraries
