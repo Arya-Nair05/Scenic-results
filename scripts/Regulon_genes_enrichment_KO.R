@@ -16,7 +16,7 @@
   source("/Users/ana207/Desktop/R_Projects/Scenic-results/functions/marker_gene_enrich_wide_df.R")
   source("/Users/ana207/Desktop/R_Projects/Scenic-results/functions/markers_enrich_fishers.R")
   source("/Users/ana207/Desktop/R_Projects/Scenic-results/functions/pairwise_fishers.R")
-  
+  source("/Users/ana207/Desktop/R_Projects/scenic_plus_results/functions/genes_enrich_fishers.R")
 ##-------------------------------------------------------------------------------------------------
 ## SC stage:
 ##-------------------------------------------------------------------------------------------------
